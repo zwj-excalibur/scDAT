@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.pth
+*.pt
+# Local experiment outputs and editor settings
+/results/
+/runs/
+/logs/
+/checkpoints/
+/.idea/
+/.vscode/
+*.log
+*.ckpt
+*.onnx
+*.tmp
+*.bak
+*.before-recovery.ipynb
+.env
