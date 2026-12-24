@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 78" width="400" height="78">
+<rect width="400" height="78" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#203345">
+<circle cx="22" cy="17" r="5" fill="#1f77b4"/><text x="34" y="22">CEL-Seq</text>
+<circle cx="22" cy="39" r="5" fill="#ff7f0e"/><text x="34" y="44">CEL-Seq2</text>
+<circle cx="22" cy="61" r="5" fill="#2ca02c"/><text x="34" y="66">Fluidigm C1</text>
+<circle cx="222" cy="17" r="5" fill="#d62728"/><text x="234" y="22">inDrop</text>
+<circle cx="222" cy="39" r="5" fill="#9467bd"/><text x="234" y="44">Smart-seq2</text>
+</g></svg>

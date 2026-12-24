@@ -2,7 +2,7 @@
 
 **Decoupled Domain-Adversarial Transformer Learning for Single-Cell RNA-Seq Annotation and Batch Correction**
 
-[中文说明](README.zh-CN.md) · [PANC8 notebook](main.ipynb) · [Architecture](#architecture) · [Quick start](#quick-start) · [Results](#results) · [Repository layout](#repository-layout)
+[PANC8 notebook](main.ipynb) · [Architecture](#architecture) · [Quick start](#quick-start) · [Results](#results) · [Repository layout](#repository-layout)
 
 scDAT transfers cell-type labels from an annotated reference to cells measured on other sequencing platforms. It produces a cell-type prediction for each target cell and a shared embedding for comparing cells across batches.
 
@@ -75,6 +75,19 @@ The following values come from a local run of the PANC8 notebook. The classifier
 
 The silhouette score measures cell-type separation. iLISI measures local batch mixing. Both use the shared embeddings of all 14,890 cells before UMAP projection.
 
+### PANC8 before and after batch correction
+
+#### Before correction · Original PANC8 UMAP
+
+| Sequencing platform | Annotated cell type |
+| :---: | :---: |
+| [![Original PANC8 UMAP by platform](docs/panc8-raw-platform.png)](docs/panc8-raw-platform.png) | [![Original PANC8 UMAP by cell type](docs/panc8-raw-cell-type.png)](docs/panc8-raw-cell-type.png) |
+| ![Platform legend](docs/panc8-raw-platform-legend.svg) | ![Cell-type legend](docs/panc8-raw-cell-type-legend.svg) |
+
+#### After correction · scDAT embedding
+
+The original plots and the notebook use different cell-type palettes. Refer to each plot’s legend when comparing clusters.
+
 [![PANC8 UMAP colored by sequencing platform on the left and annotated cell type on the right](docs/panc8-umap.png)](docs/panc8-umap.png)
 
 ## Repository layout
@@ -96,7 +109,6 @@ scDAT/
 │   └── batch_labels.csv        # Sequencing-platform mapping
 ├── docs/                       # Architecture and example figures
 ├── README.md
-├── README.zh-CN.md
 └── results/                    # Created by the notebook
 ```
 

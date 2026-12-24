@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 166" width="400" height="166">
+<rect width="400" height="166" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#203345">
+<circle cx="22" cy="17" r="5" fill="#1f77b4"/><text x="34" y="22">acinar</text>
+<circle cx="22" cy="39" r="5" fill="#ff7f0e"/><text x="34" y="44">activated stellate</text>
+<circle cx="22" cy="61" r="5" fill="#279e68"/><text x="34" y="66">alpha</text>
+<circle cx="22" cy="83" r="5" fill="#d62728"/><text x="34" y="88">beta</text>
+<circle cx="22" cy="105" r="5" fill="#aa40fc"/><text x="34" y="110">delta</text>
+<circle cx="22" cy="127" r="5" fill="#8c564b"/><text x="34" y="132">ductal</text>
+<circle cx="22" cy="149" r="5" fill="#e377c2"/><text x="34" y="154">endothelial</text>
+<circle cx="222" cy="17" r="5" fill="#b5bd61"/><text x="234" y="22">epsilon</text>
+<circle cx="222" cy="39" r="5" fill="#17becf"/><text x="234" y="44">gamma</text>
+<circle cx="222" cy="61" r="5" fill="#aec7e8"/><text x="234" y="66">macrophage</text>
+<circle cx="222" cy="83" r="5" fill="#ffbb78"/><text x="234" y="88">mast</text>
+<circle cx="222" cy="105" r="5" fill="#98df8a"/><text x="234" y="110">quiescent stellate</text>
+<circle cx="222" cy="127" r="5" fill="#ff9896"/><text x="234" y="132">schwann</text>
+</g></svg>
