@@ -77,18 +77,9 @@ The silhouette score measures cell-type separation. iLISI measures local batch m
 
 ### PANC8 before and after batch correction
 
-#### Before correction · Original PANC8 UMAP
+[![PANC8 UMAPs before correction (left) and after scDAT (right), colored by sequencing platform (top) and annotated cell type (bottom)](docs/panc8-comparison.png)](docs/panc8-comparison.png)
 
-| Sequencing platform | Annotated cell type |
-| :---: | :---: |
-| [![Original PANC8 UMAP by platform](docs/panc8-raw-platform.png)](docs/panc8-raw-platform.png) | [![Original PANC8 UMAP by cell type](docs/panc8-raw-cell-type.png)](docs/panc8-raw-cell-type.png) |
-| ![Platform legend](docs/panc8-raw-platform-legend.svg) | ![Cell-type legend](docs/panc8-raw-cell-type-legend.svg) |
-
-#### After correction · scDAT embedding
-
-The original plots and the notebook use different cell-type palettes. Refer to each plot’s legend when comparing clusters.
-
-[![PANC8 UMAP colored by sequencing platform on the left and annotated cell type on the right](docs/panc8-umap.png)](docs/panc8-umap.png)
+Both columns show the same 14,890 cells. Each row uses a shared color key. The two UMAPs were fitted separately, so cluster positions are specific to each projection.
 
 ## Repository layout
 
